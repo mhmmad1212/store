@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>صفحة ترحيبية</title>
+    <style>
+      :root {
+        --bg-1: #0f172a;
+        --bg-2: #1e293b;
+        --card: #ffffff;
+        --text: #0f172a;
+        --accent: #2563eb;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        font-family: "Tajawal", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+        background: radial-gradient(circle at top right, var(--bg-2), var(--bg-1));
+        color: var(--text);
+      }
+
+      .welcome-card {
+        width: min(92vw, 620px);
+        background: var(--card);
+        border-radius: 20px;
+        padding: 2rem;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0 0 0.75rem;
+        font-size: clamp(1.8rem, 3vw, 2.6rem);
+      }
+
+      p {
+        margin: 0;
+        font-size: 1.1rem;
+        line-height: 1.8;
+        color: #334155;
+      }
+
+      .badge {
+        display: inline-block;
+        margin-bottom: 1rem;
+        padding: 0.35rem 0.8rem;
+        border-radius: 999px;
+        background: #dbeafe;
+        color: var(--accent);
+        font-weight: 700;
+      }
+
+      .cta {
+        margin-top: 1.5rem;
+        display: inline-block;
+        padding: 0.75rem 1.2rem;
+        border-radius: 12px;
+        background: var(--accent);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 700;
+      }
+
+      .cta:hover {
+        filter: brightness(1.1);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="welcome-card">
+      <span class="badge">أهلًا وسهلًا 👋</span>
+      <h1>مرحبًا بك في موقعنا</h1>
+      <p>
+        يسعدنا وجودك هنا. هذه صفحة واجهة ترحيبية بسيطة وجاهزة كنقطة بداية لأي مشروع واجهات أمامية.
+      </p>
+      <a class="cta" href="#">ابدأ الآن</a>
+    </main>
+  </body>
+</html>
